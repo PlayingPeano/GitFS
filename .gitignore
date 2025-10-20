@@ -1,0 +1,5 @@
+*.o
+gitfs
+.DS_Store
+.vscode/
+tmp/
